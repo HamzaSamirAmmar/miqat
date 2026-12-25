@@ -28,5 +28,7 @@
 	<string>Miqat uses your location once to calculate prayer times for where you are. Your location never leaves your Mac.</string>
 	<key>NSPrincipalClass</key>
 	<string>NSApplication</string>
+	<key>NSSupportsLiveActivities</key>
+	<true/>
 </dict>
 </plist>

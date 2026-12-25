@@ -208,6 +208,14 @@ final class PrayerScheduleStore: ObservableObject {
         }
     }
 
+    /// Where the iqama countdown shows. Live Activity needs macOS 27.3.
+    @Published var iqamaDisplay: IqamaDisplay = .menuBar {
+        didSet {
+            guard oldValue != iqamaDisplay else { return }
+            UserDefaults.standard.set(iqamaDisplay.rawValue, forKey: Keys.iqamaDisplay)
+        }
+    }
+
     /// The prayer awaiting its iqama right now, when the countdown is enabled.
     var pendingIqama: IqamaCalculator.Pending? {
         iqamaCountdownEnabled
@@ -295,6 +303,7 @@ final class PrayerScheduleStore: ObservableObject {
         static let reminderPrayers = "miqat.reminder.prayers"
         static let duhaReminderEnabled = "miqat.reminder.duha"
         static let iqamaCountdownEnabled = "miqat.iqama.countdown"
+        static let iqamaDisplay = "miqat.iqama.display"
         static let iqamaGaps = "miqat.iqama.gaps"
         static let iqamaWarningEnabled = "miqat.iqama.warning.enabled"
         static let iqamaWarningMinutes = "miqat.iqama.warning.minutes"
@@ -391,6 +400,10 @@ final class PrayerScheduleStore: ObservableObject {
         }
         if UserDefaults.standard.object(forKey: Keys.duhaReminderEnabled) != nil {
             duhaReminderEnabled = UserDefaults.standard.bool(forKey: Keys.duhaReminderEnabled)
+        }
+        if let stored = UserDefaults.standard.string(forKey: Keys.iqamaDisplay),
+           let restored = IqamaDisplay(rawValue: stored) {
+            iqamaDisplay = restored
         }
         if UserDefaults.standard.object(forKey: Keys.iqamaCountdownEnabled) != nil {
             iqamaCountdownEnabled = UserDefaults.standard.bool(forKey: Keys.iqamaCountdownEnabled)

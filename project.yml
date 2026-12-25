@@ -10,6 +10,10 @@ settings:
     SWIFT_VERSION: "5.9"
     CODE_SIGN_IDENTITY: "-"
     ENABLE_HARDENED_RUNTIME: "NO"
+    # Overridden by scripts/run-dev.sh. Overriding PRODUCT_NAME itself would
+    # rename the widget extension too.
+    MIQAT_NAME: Miqat
+    MIQAT_BUNDLE_ID: personal.hamza.miqat
 
 packages:
   Adhan:
@@ -22,10 +26,12 @@ targets:
     platform: macOS
     sources:
       - path: Miqat/Sources
+      - path: Miqat/Shared
       - path: Miqat/Assets.xcassets
       - path: Miqat/Resources
     dependencies:
       - package: Adhan
+      - target: MiqatWidgets
     info:
       path: Miqat/Info.plist
       properties:
@@ -34,15 +40,43 @@ targets:
         CFBundleVersion: "4"
         LSApplicationCategoryType: public.app-category.utilities
         LSUIElement: true
+        NSSupportsLiveActivities: true
         NSPrincipalClass: NSApplication
         NSLocationWhenInUseUsageDescription: >-
           Miqat uses your location once to calculate prayer times for where you
           are. Your location never leaves your Mac.
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: personal.hamza.miqat
-        PRODUCT_NAME: Miqat
+        PRODUCT_BUNDLE_IDENTIFIER: $(MIQAT_BUNDLE_ID)
+        PRODUCT_NAME: $(MIQAT_NAME)
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: "1.3.0"
+        CURRENT_PROJECT_VERSION: "4"
+
+  MiqatWidgets:
+    type: app-extension
+    platform: macOS
+    deploymentTarget: "27.3"
+    sources:
+      - path: MiqatWidgets
+        excludes: [Info.plist, MiqatWidgets.entitlements]
+      - path: Miqat/Shared
+    info:
+      path: MiqatWidgets/Info.plist
+      properties:
+        CFBundleDisplayName: Miqat
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    entitlements:
+      path: MiqatWidgets/MiqatWidgets.entitlements
+      properties:
+        # macOS only loads sandboxed extensions.
+        com.apple.security.app-sandbox: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(MIQAT_BUNDLE_ID).widgets
         MARKETING_VERSION: "1.3.0"
         CURRENT_PROJECT_VERSION: "4"
 

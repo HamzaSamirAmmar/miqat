@@ -27,6 +27,8 @@ final class StatusItemController: NSObject, NSPopoverDelegate {
     private var resignKeyObserver: NSObjectProtocol?
     private var resignActiveObserver: NSObjectProtocol?
     private var lastCloseTime: TimeInterval = 0
+    /// Type-erased: stored properties can't be limited to macOS 27.3.
+    private var liveActivity: Any?
     private var pulseTimer: Timer?
 
     init(store: PrayerScheduleStore, locationManager: LocationManager, adhanPlayer: AdhanPlayer, adhanNotifier: SystemAdhanNotifier) {
@@ -73,6 +75,30 @@ final class StatusItemController: NSObject, NSPopoverDelegate {
         }
     }
 
+    /// Returns whether the countdown is showing as a Live Activity.
+    private func syncLiveActivity() -> Bool {
+        guard #available(macOS 27.3, *) else { return false }
+        let pending = store.iqamaDisplay == .liveActivity ? store.pendingIqama : nil
+        return MainActor.assumeIsolated {
+            let activity = liveActivity as? IqamaLiveActivity ?? IqamaLiveActivity()
+            liveActivity = activity
+            // Same threshold as the menu bar's warning.
+            let warning = store.iqamaWarningEnabled && pending.map {
+                $0.iqama.timeIntervalSince(store.now) <= TimeInterval(store.iqamaWarningMinutes * 60)
+            } == true
+            // A widget can't run a looping animation, so the pulse is one update
+            // a second, alternating the color; the widget fades between them.
+            let remaining = pending?.iqama.timeIntervalSince(store.now) ?? 0
+            let lit = warning && Int(remaining.rounded()) % 2 == 0
+            activity.sync(
+                pending,
+                today: store.today,
+                warningColorHex: lit ? store.iqamaWarningColorHex : nil
+            )
+            return pending != nil && activity.isShowing
+        }
+    }
+
     // MARK: - Title rendering
 
     private func renderTitle() {
@@ -93,9 +119,12 @@ final class StatusItemController: NSObject, NSPopoverDelegate {
             return
         }
 
+        let inLiveActivity = syncLiveActivity()
+
         // Between the adhan and the iqama, the bar counts down to the iqama
         // instead of toward the next prayer.
-        if let iqama = store.pendingIqama {
+        // The menu bar stays the fallback until an activity is really showing.
+        if let iqama = store.pendingIqama, !inLiveActivity {
             let remaining = iqama.iqama.timeIntervalSince(store.now)
             let clock = Format.clock(remaining)
             let label = Localization.shared.string("iqama.label")

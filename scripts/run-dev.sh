@@ -10,10 +10,13 @@ APP="$BUILD_DIR/Build/Products/Debug/Miqat Dev.app"
 
 xcodebuild -project Miqat.xcodeproj -scheme Miqat -configuration Debug \
   -derivedDataPath "$BUILD_DIR" \
-  PRODUCT_BUNDLE_IDENTIFIER=personal.hamza.miqat.dev \
-  PRODUCT_NAME="Miqat Dev" \
+  MIQAT_BUNDLE_ID=personal.hamza.miqat.dev \
+  MIQAT_NAME="Miqat Dev" \
   build | tail -3
 
 pkill -f "Miqat Dev.app/Contents/MacOS" 2>/dev/null || true
 while pgrep -f "Miqat Dev.app/Contents/MacOS" >/dev/null; do sleep 0.2; done
+# macOS keeps the widget extension alive across builds and would go on drawing
+# the Live Activity with the old code.
+pkill -f "Miqat Dev.app/Contents/PlugIns" 2>/dev/null || true
 open "$APP"

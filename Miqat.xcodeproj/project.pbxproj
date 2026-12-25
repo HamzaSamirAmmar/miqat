@@ -18,9 +18,11 @@
 		436726AE8C68ACFEE14004D5 /* IqamaCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1523ED063F268CEDC2A6969 /* IqamaCalculator.swift */; };
 		43695A494F0B7A7CFCD6F569 /* aqsa.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 65EF2FF08AC0060A6C769FD1 /* aqsa.mp3 */; };
 		4824681CFC6F921B99D4D1B8 /* UpdateChecker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A8FCBB06A89AC1170E288A2 /* UpdateChecker.swift */; };
+		4991B043F9582DF5D5E43664 /* IqamaActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = BED48D0EA755E7E76D0AB07F /* IqamaActivityAttributes.swift */; };
 		4ACC5BDE39FFD7330E4C3DF7 /* PrayerEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C4C26866D2F56AC10117FCA /* PrayerEngineTests.swift */; };
 		4C0B50BB8261341F76F20BC3 /* abdulbasit.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = CE2521E5E9B731DBC810A348 /* abdulbasit.mp3 */; };
 		4DE211067583EEF7EE9FA529 /* LocationChooser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 058F38C5C094BDAA14C1816D /* LocationChooser.swift */; };
+		4F5B2A0F7E63B7EA5CDBB28C /* IqamaLiveActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 225336E8F2185448777DCA78 /* IqamaLiveActivity.swift */; };
 		55587CE186433522BCAB0A35 /* UpdateCheckerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7FDF63A43D7A354A8803601B /* UpdateCheckerTests.swift */; };
 		5B7E9BB271D037919ACEFFDB /* CityDatabaseTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 860821B45504D597A387EBCB /* CityDatabaseTests.swift */; };
 		5C7AD9E521DF7EDD02CF09FD /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20A25601D0A28A59E9A4FC7 /* DesignSystem.swift */; };
@@ -29,8 +31,10 @@
 		7032EE14431C73A28E1C0E01 /* abdulbasit-fajr.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 769853FFB5B01067B39761FE /* abdulbasit-fajr.mp3 */; };
 		72636DDB3D199C5E9E495B95 /* cities.json in Resources */ = {isa = PBXBuildFile; fileRef = 47CECBF08F8F963FBB904BA4 /* cities.json */; };
 		798A156BDADB4ECDEF59C42F /* AdhanScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D0D744E2B0DEB85E80BCCBE /* AdhanScheduler.swift */; };
+		89C6931050A2E90B84E65176 /* MiqatWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 00E8446D5F50208F07561A80 /* MiqatWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		8F58BB72839B4AC062D3E2D6 /* AdhanTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAB5A3355BCDDBFF70B09217 /* AdhanTests.swift */; };
 		9352C135D2067AEB85551935 /* LocalizationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301A77A84D61801D29005E32 /* LocalizationTests.swift */; };
+		94433B573F79E995B01AB632 /* MiqatWidgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 436E3A3CE96E9B094C588C2A /* MiqatWidgets.swift */; };
 		9C4548DBBAF6A4BC858DCDEE /* ReminderScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = F670D6A688CD72B6D1C2CD5E /* ReminderScheduler.swift */; };
 		9C9A73A4C402BC963D32A189 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFE63F8748150F89A836CFD9 /* SettingsView.swift */; };
 		A117ACEDE5BB5FB382654B82 /* AdhanCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = A053A789C94C994C177E3CAD /* AdhanCatalog.swift */; };
@@ -52,6 +56,7 @@
 		E478E9E00EDA54D532B20C43 /* CREDITS.md in Resources */ = {isa = PBXBuildFile; fileRef = BE05D2B4770998F051409CE4 /* CREDITS.md */; };
 		E4ADE97DEC0836ED690F0CB8 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC16E9E47650EEB874667644 /* Theme.swift */; };
 		E728456C4C640836C3977AB6 /* ReminderSchedulerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D158F2D941969A4B48CAE102 /* ReminderSchedulerTests.swift */; };
+		E83103CDF76979214700DD79 /* IqamaActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = BED48D0EA755E7E76D0AB07F /* IqamaActivityAttributes.swift */; };
 		ED5D18BF5EA582A6F2B88B0E /* StatusItemController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBC582F97510279AD91D1E64 /* StatusItemController.swift */; };
 		EDA07005C19E2B18D917E118 /* Localization.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88E906A1C7CA8D11F21BCF56 /* Localization.swift */; };
 		F1B3401572C4D8219F6A6AC9 /* IqamaSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A8AE1B32C748832181CD7E3 /* IqamaSettingsView.swift */; };
@@ -65,15 +70,39 @@
 			remoteGlobalIDString = E740860435D5F8D4411211AA;
 			remoteInfo = Miqat;
 		};
+		F7449E2D6BC1EC0F91B19F6E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E4BDD7CC97B1D9F3E1286097 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 71951D9D8BD4CFC360C05C3E;
+			remoteInfo = MiqatWidgets;
+		};
 /* End PBXContainerItemProxy section */
 
+/* Begin PBXCopyFilesBuildPhase section */
+		66AA1A212F19081B5A1DF7B9 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				89C6931050A2E90B84E65176 /* MiqatWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
+		00E8446D5F50208F07561A80 /* MiqatWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = MiqatWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		058F38C5C094BDAA14C1816D /* LocationChooser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationChooser.swift; sourceTree = "<group>"; };
 		21B15AE204EB1B2D853F5FA2 /* makkah-fajr.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "makkah-fajr.mp3"; sourceTree = "<group>"; };
+		225336E8F2185448777DCA78 /* IqamaLiveActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IqamaLiveActivity.swift; sourceTree = "<group>"; };
 		2C4C26866D2F56AC10117FCA /* PrayerEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrayerEngineTests.swift; sourceTree = "<group>"; };
 		2D313837F13D833CD15B2971 /* PrayerScheduleStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrayerScheduleStore.swift; sourceTree = "<group>"; };
 		301A77A84D61801D29005E32 /* LocalizationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalizationTests.swift; sourceTree = "<group>"; };
 		40D06787CC59BB3A09C84FC4 /* PlacePersistenceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlacePersistenceTests.swift; sourceTree = "<group>"; };
+		436E3A3CE96E9B094C588C2A /* MiqatWidgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MiqatWidgets.swift; sourceTree = "<group>"; };
 		47595CB6A45844F4401F20D1 /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
 		47CECBF08F8F963FBB904BA4 /* cities.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = cities.json; sourceTree = "<group>"; };
 		4A8AE1B32C748832181CD7E3 /* IqamaSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IqamaSettingsView.swift; sourceTree = "<group>"; };
@@ -100,6 +129,7 @@
 		B3D08EA7589CB460D3E0CC42 /* MenuBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarView.swift; sourceTree = "<group>"; };
 		B500B0686F7CF62A58FF8483 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		BE05D2B4770998F051409CE4 /* CREDITS.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CREDITS.md; sourceTree = "<group>"; };
+		BED48D0EA755E7E76D0AB07F /* IqamaActivityAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IqamaActivityAttributes.swift; sourceTree = "<group>"; };
 		BFE63F8748150F89A836CFD9 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		C12E5AFD90C3310C6C9CB574 /* makkah.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = makkah.mp3; sourceTree = "<group>"; };
 		C87DDC9BA54BE5D8414747B5 /* MenuBarIcon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarIcon.swift; sourceTree = "<group>"; };
@@ -136,6 +166,7 @@
 			children = (
 				CB9F4367BC4700501F2D1E66 /* Miqat */,
 				AC9F9D4497F5AC0D2BB64F3E /* MiqatTests */,
+				560A86882B83B316AF00C783 /* MiqatWidgets */,
 				C3F6DA8B3B7386294A5C0261 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -158,6 +189,22 @@
 			path = Adhan;
 			sourceTree = "<group>";
 		};
+		4471E7AF8ED2FB8CED100597 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				BED48D0EA755E7E76D0AB07F /* IqamaActivityAttributes.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		560A86882B83B316AF00C783 /* MiqatWidgets */ = {
+			isa = PBXGroup;
+			children = (
+				436E3A3CE96E9B094C588C2A /* MiqatWidgets.swift */,
+			);
+			path = MiqatWidgets;
+			sourceTree = "<group>";
+		};
 		8966537BA2C1CAF310EBDD15 /* Sources */ = {
 			isa = PBXGroup;
 			children = (
@@ -170,6 +217,7 @@
 				F20A25601D0A28A59E9A4FC7 /* DesignSystem.swift */,
 				DF90AA48406F3E3088F428E8 /* Format.swift */,
 				E1523ED063F268CEDC2A6969 /* IqamaCalculator.swift */,
+				225336E8F2185448777DCA78 /* IqamaLiveActivity.swift */,
 				4A8AE1B32C748832181CD7E3 /* IqamaSettingsView.swift */,
 				88E906A1C7CA8D11F21BCF56 /* Localization.swift */,
 				058F38C5C094BDAA14C1816D /* LocationChooser.swift */,
@@ -220,6 +268,7 @@
 			children = (
 				54BBFA229BFC2E1C7E9B3353 /* Miqat.app */,
 				7417A1225854B39BDA08B219 /* MiqatTests.xctest */,
+				00E8446D5F50208F07561A80 /* MiqatWidgets.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -229,6 +278,7 @@
 			children = (
 				B500B0686F7CF62A58FF8483 /* Assets.xcassets */,
 				BA45F0DA479937D631E44949 /* Resources */,
+				4471E7AF8ED2FB8CED100597 /* Shared */,
 				8966537BA2C1CAF310EBDD15 /* Sources */,
 			);
 			path = Miqat;
@@ -237,6 +287,23 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		71951D9D8BD4CFC360C05C3E /* MiqatWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 85516A2CAC73BBE61F94C3B5 /* Build configuration list for PBXNativeTarget "MiqatWidgets" */;
+			buildPhases = (
+				CDDC2FE9924B69A014A35E83 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MiqatWidgets;
+			packageProductDependencies = (
+			);
+			productName = MiqatWidgets;
+			productReference = 00E8446D5F50208F07561A80 /* MiqatWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 		72F427C0B7F12005C6CC4EB0 /* MiqatTests */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 22917AEBDB57483F11E78474 /* Build configuration list for PBXNativeTarget "MiqatTests" */;
@@ -262,10 +329,12 @@
 				0DB080C2F83BB1AE5875E385 /* Sources */,
 				6F66F6B202BEB9F4AEEDB4F7 /* Resources */,
 				16A81D6F083665B65635D4E3 /* Frameworks */,
+				66AA1A212F19081B5A1DF7B9 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				69A14DFDB789F33D75BCC687 /* PBXTargetDependency */,
 			);
 			name = Miqat;
 			packageProductDependencies = (
@@ -304,6 +373,7 @@
 			projectRoot = "";
 			targets = (
 				E740860435D5F8D4411211AA /* Miqat */,
+				71951D9D8BD4CFC360C05C3E /* MiqatWidgets */,
 				72F427C0B7F12005C6CC4EB0 /* MiqatTests */,
 			);
 		};
@@ -345,7 +415,9 @@
 				B56D1AAA49601245A64ADFE3 /* CityDatabase.swift in Sources */,
 				5C7AD9E521DF7EDD02CF09FD /* DesignSystem.swift in Sources */,
 				01FF2E6D3D0F31BF0B7E931B /* Format.swift in Sources */,
+				4991B043F9582DF5D5E43664 /* IqamaActivityAttributes.swift in Sources */,
 				436726AE8C68ACFEE14004D5 /* IqamaCalculator.swift in Sources */,
+				4F5B2A0F7E63B7EA5CDBB28C /* IqamaLiveActivity.swift in Sources */,
 				F1B3401572C4D8219F6A6AC9 /* IqamaSettingsView.swift in Sources */,
 				EDA07005C19E2B18D917E118 /* Localization.swift in Sources */,
 				4DE211067583EEF7EE9FA529 /* LocationChooser.swift in Sources */,
@@ -381,9 +453,23 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		CDDC2FE9924B69A014A35E83 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E83103CDF76979214700DD79 /* IqamaActivityAttributes.swift in Sources */,
+				94433B573F79E995B01AB632 /* MiqatWidgets.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		69A14DFDB789F33D75BCC687 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 71951D9D8BD4CFC360C05C3E /* MiqatWidgets */;
+			targetProxy = F7449E2D6BC1EC0F91B19F6E /* PBXContainerItemProxy */;
+		};
 		992AFF6DFD35137427EBF746 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = E740860435D5F8D4411211AA /* Miqat */;
@@ -420,8 +506,8 @@
 					"@executable_path/../Frameworks",
 				);
 				MARKETING_VERSION = 1.3.0;
-				PRODUCT_BUNDLE_IDENTIFIER = personal.hamza.miqat;
-				PRODUCT_NAME = Miqat;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(MIQAT_BUNDLE_ID)";
+				PRODUCT_NAME = "$(MIQAT_NAME)";
 				SDKROOT = macosx;
 			};
 			name = Debug;
@@ -474,6 +560,8 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MIQAT_BUNDLE_ID = personal.hamza.miqat;
+				MIQAT_NAME = Miqat;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -483,6 +571,25 @@
 				SWIFT_VERSION = 5.9;
 			};
 			name = Release;
+		};
+		742A66CEFC21FCC480889491 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = MiqatWidgets/MiqatWidgets.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 4;
+				INFOPLIST_FILE = MiqatWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 27.3;
+				MARKETING_VERSION = 1.3.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(MIQAT_BUNDLE_ID).widgets";
+				SDKROOT = macosx;
+			};
+			name = Debug;
 		};
 		81EE371789ADEEE798DF75A7 /* Debug */ = {
 			isa = XCBuildConfiguration;
@@ -538,6 +645,8 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MIQAT_BUNDLE_ID = personal.hamza.miqat;
+				MIQAT_NAME = Miqat;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -548,6 +657,25 @@
 				SWIFT_VERSION = 5.9;
 			};
 			name = Debug;
+		};
+		9AF63E4D228E00F8612AF640 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = MiqatWidgets/MiqatWidgets.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 4;
+				INFOPLIST_FILE = MiqatWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 27.3;
+				MARKETING_VERSION = 1.3.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(MIQAT_BUNDLE_ID).widgets";
+				SDKROOT = macosx;
+			};
+			name = Release;
 		};
 		DE093D982DCA87D7C6D3DEB4 /* Release */ = {
 			isa = XCBuildConfiguration;
@@ -561,8 +689,8 @@
 					"@executable_path/../Frameworks",
 				);
 				MARKETING_VERSION = 1.3.0;
-				PRODUCT_BUNDLE_IDENTIFIER = personal.hamza.miqat;
-				PRODUCT_NAME = Miqat;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(MIQAT_BUNDLE_ID)";
+				PRODUCT_NAME = "$(MIQAT_NAME)";
 				SDKROOT = macosx;
 			};
 			name = Release;
@@ -609,6 +737,15 @@
 			buildConfigurations = (
 				2279C7F96A01DF03858809A2 /* Debug */,
 				DE093D982DCA87D7C6D3DEB4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		85516A2CAC73BBE61F94C3B5 /* Build configuration list for PBXNativeTarget "MiqatWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				742A66CEFC21FCC480889491 /* Debug */,
+				9AF63E4D228E00F8612AF640 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
