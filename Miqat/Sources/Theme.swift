@@ -1,5 +1,17 @@
 import Foundation
 
+/// Where the iqama countdown shows.
+enum IqamaDisplay: String, CaseIterable, Identifiable {
+    case menuBar
+    case liveActivity
+
+    var id: String { rawValue }
+
+    var displayName: String {
+        Localization.shared.string("settings.iqama.display.\(rawValue)")
+    }
+}
+
 /// Menu bar title theme.
 enum TitleStyle: String, CaseIterable, Identifiable {
     /// "🕌" — just the icon, Control Center style. The countdown lives in the

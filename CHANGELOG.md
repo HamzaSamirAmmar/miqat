@@ -4,6 +4,16 @@ All notable changes to Miqat are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 and the project uses [Semantic Versioning](https://semver.org).
 
+## [Unreleased]
+
+### Added
+
+- On macOS 27.3 and later, the iqama countdown can show as a Live Activity
+  instead of in the menu bar (Settings › Iqama). It pulses in the low-time
+  warning color. macOS only lets a visible app start one, so it appears once
+  Miqat is opened between the adhan and the iqama; until then the menu bar
+  keeps counting down.
+
 ## [1.3.0] — 2026-10-13
 
 ### Added

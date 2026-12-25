@@ -14,6 +14,9 @@ struct IqamaSettingsView: View {
 
             ScrollView {
                 VStack(alignment: .leading, spacing: 16) {
+                    if #available(macOS 27.3, *) {
+                        displaySection
+                    }
                     gapsSection
                     warningSection
                 }
@@ -22,6 +25,31 @@ struct IqamaSettingsView: View {
             }
             .frame(maxHeight: 470)
             .fixedSize(horizontal: false, vertical: true)
+        }
+    }
+
+    // MARK: - Display
+
+    private var displaySection: some View {
+        FormSection(title: localization.string("settings.iqama.section.display"), systemImage: "menubar.rectangle") {
+            VStack(alignment: .leading, spacing: 4) {
+                Picker("", selection: $store.iqamaDisplay) {
+                    ForEach(IqamaDisplay.allCases) { display in
+                        Text(display.displayName).tag(display)
+                    }
+                }
+                .pickerStyle(.segmented)
+                .labelsHidden()
+
+                if store.iqamaDisplay == .liveActivity {
+                    Text(localization.string("settings.iqama.display.hint"))
+                        .font(.caption2)
+                        .foregroundStyle(.secondary)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+            }
+            .padding(.horizontal, 10)
+            .padding(.vertical, 6)
         }
     }
 

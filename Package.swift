@@ -20,7 +20,7 @@ let package = Package(
             ],
             path: "Miqat",
             exclude: ["Info.plist", "Assets.xcassets"],
-            sources: ["Sources"],
+            sources: ["Sources", "Shared"],
             resources: [.copy("Resources")]
         ),
         .testTarget(
