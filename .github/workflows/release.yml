@@ -6,7 +6,10 @@ on:
 
 jobs:
   release:
-    runs-on: macos-latest
+    # The Live Activity needs the macOS 27.3 SDK.
+    runs-on: xcode-27
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_27.3.app
     permissions:
       contents: write
     steps:
